@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0A0A0A">
 <title>Galeria Faladigo · Portfólio 2026</title>
-<meta name="description" content="Portfólio 2026 da Galeria Faladigo: casamentos, retratos, marcas, eventos e festas infantis. Fotografia de Rodrigo (Digo), Presidente Prudente · SP.">
+<meta name="description" content="Portfólio 2026 da Galeria Faladigo: moda e stylist, casamento, gestante, casal, formatura, cursos, 15 anos e ensaios, infantil, eventos. Fotografia de Rodrigo (Digo), Presidente Prudente · SP.">
 <link rel="canonical" href="https://faladigo.github.io/galeriafaladigo/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Galeria Faladigo · Portfólio 2026">
-<meta property="og:description" content="19 edições, 205 fotografias. Casamentos, retratos, marcas, eventos e infantil.">
-<meta property="og:image" content="https://faladigo.github.io/galeriafaladigo/img/01/g-01.jpg">
+<meta property="og:description" content="Portfólio 2026 da Galeria Faladigo: moda e stylist, casamento, gestante, casal, formatura, cursos, 15 anos e ensaios, infantil, eventos. Fotografia de Rodrigo (Digo), Presidente Prudente · SP.">
+<meta property="og:image" content="https://faladigo.github.io/galeriafaladigo/img/theo---nova-marca/g-01.jpg">
 <meta property="og:url" content="https://faladigo.github.io/galeriafaladigo/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Ctext x='8' y='41' font-family='Georgia,serif' font-size='24' fill='%23F1EBE0'%3EGFD%3C/text%3E%3Ccircle cx='55' cy='38' r='3.5' fill='%23C9A25A'/%3E%3C/svg%3E">
@@ -47,6 +47,37 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 @keyframes surge{from{opacity:0;transform:translateY(12px)}}
 @keyframes linha{to{transform:translateX(-50%) scaleX(1)}}
 
+/* menu de categorias */
+.nav .menu{display:flex;gap:1.5rem;overflow-x:auto;scrollbar-width:none;margin:0 2rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 1rem,#000 calc(100% - 1rem),transparent);padding:0 1rem}
+.nav .menu::-webkit-scrollbar{display:none}
+.nav .menu a{white-space:nowrap;font:300 .7rem "JetBrains Mono",monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--c64);padding:.3rem 0;border-bottom:1px solid transparent;transition:.3s}
+.nav .menu a:hover{color:var(--creme)}
+.nav .menu a.on{color:var(--dourado);border-bottom-color:var(--dourado)}
+.nav .cta{flex:none;white-space:nowrap;font:300 .7rem "JetBrains Mono",monospace;letter-spacing:.13em;text-transform:uppercase;border:1px solid var(--c42);padding:.55rem 1rem;transition:.3s}
+.nav .cta:hover{border-color:var(--dourado);color:var(--dourado)}
+@media (max-width:900px){.nav{flex-wrap:wrap;row-gap:.5rem}.nav .menu{order:3;flex:1 0 100%;margin:0 calc(var(--m)*-1);padding:0 var(--m)}}
+.cats{padding:8rem var(--m) 4rem}
+.cats-top{margin-bottom:2.6rem}
+.cats h2,.cat-top h1{font:300 clamp(2.6rem,6vw,5.4rem)/.95 Fraunces,serif;letter-spacing:-.02em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:2.4rem 1.2rem}
+.card-im{aspect-ratio:4/5;overflow:hidden;background:var(--grafite);margin-bottom:.9rem;position:relative}
+.card-im img{width:100%;height:100%;object-fit:cover;object-position:center 30%;transition:transform 1.2s var(--ease)}
+.card-im::after{content:"";position:absolute;inset:0;border:1px solid transparent;transition:border-color .4s}
+.card:hover .card-im img{transform:scale(1.04)}
+.card:hover .card-im::after{border-color:var(--dourado)}
+.card h3{font:300 clamp(1.5rem,2.4vw,2.1rem)/1.1 Fraunces,serif;margin-top:.3rem}
+.card:hover h3{font-style:italic}
+.cat-top{padding:10rem var(--m) 1rem;display:grid;gap:1rem}
+.cat-top h1{font-size:clamp(3.4rem,10vw,9rem);line-height:.9;letter-spacing:-.035em}
+.cat-top h1::after{content:"";display:block;width:4.5rem;height:1px;background:var(--dourado);margin-top:1.6rem}
+.sessoes{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.sessoes a{font:300 .7rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:.55rem .9rem;border:1px solid var(--c12);color:var(--c64);transition:.3s}
+.sessoes a:hover{border-color:var(--dourado);color:var(--dourado)}
+.vizinhas{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:center;padding:5rem var(--m);margin-top:4rem;border-top:1px solid var(--c12)}
+.vizinhas strong{display:block;font:300 clamp(1.4rem,3vw,2.6rem)/1.1 Fraunces,serif;margin-top:.4rem}
+.vizinhas a:hover strong{font-style:italic;color:var(--dourado)}
+.vizinhas .dir{text-align:right}
+@media (max-width:640px){.vizinhas{grid-template-columns:1fr 1fr}.vizinhas .meio{display:none}}
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:1.1rem var(--m);transition:background .4s,backdrop-filter .4s}
 .nav.solida{background:rgba(10,10,10,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--c06)}
@@ -55,7 +86,7 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 .nav nav a:hover{color:var(--creme)}
 .nav .cta{border:1px solid var(--c42);padding:.55rem 1rem;color:var(--creme)!important}
 .nav .cta:hover{border-color:var(--dourado);color:var(--dourado)!important}
-@media (max-width:720px){.nav nav a:not(.cta){display:none}}
+
 
 /* hero */
 .hero{min-height:min(100svh,1000px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--m);align-items:end;padding:7rem var(--m) 3.5rem}
@@ -103,7 +134,12 @@ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/sv
 
 /* edições */
 .ed{padding:7rem var(--m) 2rem;border-top:1px solid var(--c06)}
-.ed.off{display:none}
+.ed.off,.cat-div.off{display:none}
+.cat-div{padding:9rem var(--m) 1rem;border-top:1px solid var(--c12);display:grid;gap:.9rem}
+.cat-div h2{font:300 clamp(3.4rem,9vw,8.5rem)/.9 Fraunces,serif;letter-spacing:-.035em}
+.cat-div h2::after{content:"";display:block;width:4.5rem;height:1px;background:var(--dourado);margin-top:1.6rem}
+.lista li.grupo a{padding-top:2.4rem}
+.lista .t.g{font-style:italic;color:var(--c64)}
 .ed-head{display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:end;margin-bottom:2.4rem}
 .ed-n{font:300 clamp(4.5rem,10vw,9rem)/.8 Fraunces,serif;color:transparent;-webkit-text-stroke:1px var(--c42)}
 .ed-tit h2{font:300 clamp(2rem,4.6vw,4rem)/1 Fraunces,serif;letter-spacing:-.02em;margin-top:.5rem}
@@ -162,254 +198,33 @@ body.trava{overflow:hidden}
 <div id="pre" aria-hidden="true"><span class="mono">GFD<i></i></span><span class="linha"></span></div>
 
 <header class="nav" id="nav">
-  <a class="mono" href="#topo" aria-label="Galeria Faladigo, início">GFD<i></i></a>
-  <nav aria-label="Principal">
-    <a href="#indice">Índice</a>
-    <a href="#edicao-01">Edições</a>
-    <a href="#contato">Contato</a>
-    <a class="cta" href="https://ig.me/m/galeriafaladigo" target="_blank" rel="noopener">Orçamento ↗</a>
-  </nav>
+  <a class="mono" href="index.html" aria-label="Galeria Faladigo, início">GFD<i></i></a>
+  <nav class="menu" aria-label="Categorias"><a href="moda-e-stylist.html">Moda e Stylist</a><a href="casamento.html">Casamento</a><a href="gestante.html">Gestante</a><a href="casal.html">Casal</a><a href="formatura.html">Formatura</a><a href="cursos.html">Cursos</a><a href="15-anos-e-ensaios.html">15 anos e ensaios</a><a href="infantil.html">Infantil</a><a href="eventos.html">Eventos</a></nav>
+  <a class="cta" href="https://ig.me/m/galeriafaladigo" target="_blank" rel="noopener">Orçamento ↗</a>
 </header>
 
 <main id="topo">
+  
   <section class="hero">
     <div>
       <span class="label">Portfólio · 2026 · Presidente Prudente · SP</span>
       <h1 class="reveal">Galeria<br><em>Faladigo</em></h1>
       <div class="sub reveal">
-        <p>Casamentos, retratos, marcas, eventos e festas infantis. Um ano de trabalho em 19 edições.</p>
-        <a class="btn" href="#indice">Ver as edições ↓</a>
+        <p>Moda e stylist, casamento, gestante, casal, formatura, cursos e festas infantis. Escolha uma categoria.</p>
+        <a class="btn" href="#categorias">Ver categorias ↓</a>
       </div>
     </div>
-    <div class="hero-foto" id="heroFoto"><img src="img/01/g-01.jpg" alt="" class="on" data-cap="01 · Valquíria" ><img src="img/02/g-01.jpg" alt="" class="" data-cap="02 · Gestante" loading=lazy><img src="img/04/g-01.jpg" alt="" class="" data-cap="04 · Ariana &amp; Vitor" loading=lazy><img src="img/05/g-01.jpg" alt="" class="" data-cap="05 · Em casa" loading=lazy><img src="img/08/g-01.jpg" alt="" class="" data-cap="08 · Nicolas Skate Shop" loading=lazy><span class="label hero-cap" id="heroCap"></span></div>
+    <div class="hero-foto" id="heroFoto"><img src="img/nicolas-skate-shop/g-01.jpg" alt="" class="on" data-cap="Moda e Stylist · Nicolas Skate Shop" ><img src="img/davi-e-layla---camisetas/g-01.jpg" alt="" class="" data-cap="Moda e Stylist · Davi e Layla · camisetas" loading=lazy><img src="img/gilberto---valquíria/g-01.jpg" alt="" class="" data-cap="Casamento · Gilberto &amp; Valquíria" loading=lazy><img src="img/ariana---vitor/g-01.jpg" alt="" class="" data-cap="Casamento · Ariana &amp; Vitor" loading=lazy><img src="img/adrielle---thales/g-01.jpg" alt="" class="" data-cap="Casamento · Adrielle &amp; Thales" loading=lazy><span class="label hero-cap" id="heroCap"></span></div>
   </section>
-
   <div class="faixa">
-    <div><strong>19</strong><span class="label">edições</span></div>
-    <div><strong>205</strong><span class="label">fotografias</span></div>
-    <div><strong>2026</strong><span class="label">Presidente Prudente · SP</span></div>
+    <div><strong>9</strong><span class="label">categorias</span></div>
+    <div><strong>20</strong><span class="label">sessões</span></div>
+    <div><strong>218</strong><span class="label">fotografias</span></div>
   </div>
-
-  <section class="indice" id="indice">
-    <div class="indice-top">
-      <div><span class="label">Sumário</span><h2>Índice</h2></div>
-      <div class="chips" role="group" aria-label="Filtrar por categoria"><button type="button" data-f="" class="on">Todas</button><button type="button" data-f="Casamentos">Casamentos</button><button type="button" data-f="Retratos">Retratos</button><button type="button" data-f="Marcas">Marcas</button><button type="button" data-f="Eventos">Eventos</button><button type="button" data-f="Infantil">Infantil</button></div>
-    </div>
-    <ol class="lista" id="lista"><li data-cat="Casamentos"><a href="#edicao-01" data-thumb="img/01/m-01.jpg"><span class="n">01</span><span class="t">Valquíria</span><span class="c">Casamentos</span><span class="d">Janeiro 2026</span></a></li><li data-cat="Retratos"><a href="#edicao-02" data-thumb="img/02/m-01.jpg"><span class="n">02</span><span class="t">Gestante</span><span class="c">Retratos</span><span class="d">Junho 2026</span></a></li><li data-cat="Marcas"><a href="#edicao-03" data-thumb="img/03/m-01.jpg"><span class="n">03</span><span class="t">Theo · nova marca</span><span class="c">Marcas</span><span class="d">Março 2026</span></a></li><li data-cat="Casamentos"><a href="#edicao-04" data-thumb="img/04/m-01.jpg"><span class="n">04</span><span class="t">Ariana &amp; Vitor</span><span class="c">Casamentos</span><span class="d">Agosto 2026</span></a></li><li data-cat="Retratos"><a href="#edicao-05" data-thumb="img/05/m-01.jpg"><span class="n">05</span><span class="t">Em casa</span><span class="c">Retratos</span><span class="d">Maio 2026</span></a></li><li data-cat="Casamentos"><a href="#edicao-06" data-thumb="img/06/m-01.jpg"><span class="n">06</span><span class="t">Pré-casamento no campo</span><span class="c">Casamentos</span><span class="d">Agosto 2026</span></a></li><li data-cat="Retratos"><a href="#edicao-07" data-thumb="img/07/m-01.jpg"><span class="n">07</span><span class="t">15 anos das gêmeas</span><span class="c">Retratos</span><span class="d">Fevereiro 2026</span></a></li><li data-cat="Marcas"><a href="#edicao-08" data-thumb="img/08/m-01.jpg"><span class="n">08</span><span class="t">Nicolas Skate Shop</span><span class="c">Marcas</span><span class="d">Março 2026</span></a></li><li data-cat="Casamentos"><a href="#edicao-09" data-thumb="img/09/m-01.jpg"><span class="n">09</span><span class="t">Bodas de Esmeralda</span><span class="c">Casamentos</span><span class="d">Janeiro 2026</span></a></li><li data-cat="Eventos"><a href="#edicao-10" data-thumb="img/10/m-01.jpg"><span class="n">10</span><span class="t">Formatura Técnico em Enfermagem</span><span class="c">Eventos</span><span class="d">Junho 2026</span></a></li><li data-cat="Infantil"><a href="#edicao-11" data-thumb="img/11/m-01.jpg"><span class="n">11</span><span class="t">Chá revelação</span><span class="c">Infantil</span><span class="d">Dezembro 2026</span></a></li><li data-cat="Retratos"><a href="#edicao-12" data-thumb="img/12/m-01.jpg"><span class="n">12</span><span class="t">Turma de Pedagogia</span><span class="c">Retratos</span><span class="d">Fevereiro 2026</span></a></li><li data-cat="Eventos"><a href="#edicao-13" data-thumb="img/13/m-01.jpg"><span class="n">13</span><span class="t">Corrida de rua</span><span class="c">Eventos</span><span class="d">Março 2026</span></a></li><li data-cat="Infantil"><a href="#edicao-14" data-thumb="img/14/m-01.jpg"><span class="n">14</span><span class="t">Jardim encantado · 2 anos</span><span class="c">Infantil</span><span class="d">Setembro 2026</span></a></li><li data-cat="Eventos"><a href="#edicao-15" data-thumb="img/15/m-01.jpg"><span class="n">15</span><span class="t">Júri simulado</span><span class="c">Eventos</span><span class="d">Novembro 2026</span></a></li><li data-cat="Infantil"><a href="#edicao-16" data-thumb="img/16/m-01.jpg"><span class="n">16</span><span class="t">Cerejas · 1 ano</span><span class="c">Infantil</span><span class="d">Julho 2026</span></a></li><li data-cat="Infantil"><a href="#edicao-17" data-thumb="img/17/m-01.jpg"><span class="n">17</span><span class="t">Futebol · 6 anos</span><span class="c">Infantil</span><span class="d">Setembro 2026</span></a></li><li data-cat="Infantil"><a href="#edicao-18" data-thumb="img/18/m-01.jpg"><span class="n">18</span><span class="t">Fazendinha · 1 ano</span><span class="c">Infantil</span><span class="d">Janeiro 2026</span></a></li><li data-cat="Infantil"><a href="#edicao-19" data-thumb="img/19/m-01.jpg"><span class="n">19</span><span class="t">Super Mario · 5 anos</span><span class="c">Infantil</span><span class="d">Abril 2026</span></a></li></ol>
+  <section class="cats" id="categorias">
+    <div class="cats-top"><span class="label">Menu</span><h2>Categorias</h2></div>
+    <div class="cards"><a class="card reveal" href="moda-e-stylist.html"><div class="card-im"><img src="img/theo---nova-marca/m-01.jpg" alt="Moda e Stylist" loading="lazy"></div><span class="label">01 · 3 sessões</span><h3>Moda e Stylist</h3></a><a class="card reveal" href="casamento.html"><div class="card-im"><img src="img/gilberto---valquíria/m-01.jpg" alt="Casamento" loading="lazy"></div><span class="label">02 · 3 sessões</span><h3>Casamento</h3></a><a class="card reveal" href="gestante.html"><div class="card-im"><img src="img/herbert---geyliane/m-01.jpg" alt="Gestante" loading="lazy"></div><span class="label">03 · 1 sessão</span><h3>Gestante</h3></a><a class="card reveal" href="casal.html"><div class="card-im"><img src="img/leandro---laís---pré-casamento/m-01.jpg" alt="Casal" loading="lazy"></div><span class="label">04 · 2 sessões</span><h3>Casal</h3></a><a class="card reveal" href="formatura.html"><div class="card-im"><img src="img/técnico-em-enfermagem/m-01.jpg" alt="Formatura" loading="lazy"></div><span class="label">05 · 2 sessões</span><h3>Formatura</h3></a><a class="card reveal" href="cursos.html"><div class="card-im"><img src="img/júri-simulado---direito/m-01.jpg" alt="Cursos" loading="lazy"></div><span class="label">06 · 1 sessão</span><h3>Cursos</h3></a><a class="card reveal" href="15-anos-e-ensaios.html"><div class="card-im"><img src="img/15-anos-das-gêmeas/m-01.jpg" alt="15 anos e ensaios" loading="lazy"></div><span class="label">07 · 1 sessão</span><h3>15 anos e ensaios</h3></a><a class="card reveal" href="infantil.html"><div class="card-im"><img src="img/chá-revelação/m-01.jpg" alt="Infantil" loading="lazy"></div><span class="label">08 · 6 sessões</span><h3>Infantil</h3></a><a class="card reveal" href="eventos.html"><div class="card-im"><img src="img/corrida-de-rua/m-01.jpg" alt="Eventos" loading="lazy"></div><span class="label">09 · 1 sessão</span><h3>Eventos</h3></a></div>
   </section>
-  <img id="flutua" alt="" aria-hidden="true">
-
-  
-<section class="ed vert" id="edicao-01" data-cat="Casamentos" data-titulo="Valquíria" data-n="01">
-  <header class="ed-head reveal">
-    <span class="ed-n">01</span>
-    <div class="ed-tit"><span class="label">Edição 01 · Casamentos</span><h2>Valquíria</h2></div>
-    <span class="label ed-meta">Janeiro 2026<br>11 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/01/m-01.jpg" data-g="img/01/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 1 de 11"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/01/m-02.jpg" data-g="img/01/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 2 de 11"></figure><figure class="ph " data-i="2"><img src="img/01/m-03.jpg" data-g="img/01/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 3 de 11"></figure><figure class="ph " data-i="3"><img src="img/01/m-04.jpg" data-g="img/01/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 4 de 11"></figure><figure class="ph " data-i="4"><img src="img/01/m-05.jpg" data-g="img/01/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 5 de 11"></figure><figure class="ph " data-i="5"><img src="img/01/m-06.jpg" data-g="img/01/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 6 de 11"></figure><figure class="ph " data-i="6"><img src="img/01/m-07.jpg" data-g="img/01/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Valquíria, foto 7 de 11"></figure><figure class="ph " data-i="7"><img src="img/01/m-08.jpg" data-g="img/01/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Valquíria, foto 8 de 11"></figure><figure class="ph " data-i="8"><img src="img/01/m-09.jpg" data-g="img/01/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Valquíria, foto 9 de 11"></figure><figure class="ph " data-i="9"><img src="img/01/m-10.jpg" data-g="img/01/g-10.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Valquíria, foto 10 de 11"></figure><figure class="ph " data-i="10"><img src="img/01/m-11.jpg" data-g="img/01/g-11.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Valquíria, foto 11 de 11"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-02" data-cat="Retratos" data-titulo="Gestante" data-n="02">
-  <header class="ed-head reveal">
-    <span class="ed-n">02</span>
-    <div class="ed-tit"><span class="label">Edição 02 · Retratos</span><h2>Gestante</h2></div>
-    <span class="label ed-meta">Junho 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/02/m-01.jpg" data-g="img/02/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/02/m-02.jpg" data-g="img/02/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/02/m-03.jpg" data-g="img/02/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/02/m-04.jpg" data-g="img/02/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/02/m-05.jpg" data-g="img/02/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/02/m-06.jpg" data-g="img/02/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/02/m-07.jpg" data-g="img/02/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Gestante, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/02/m-08.jpg" data-g="img/02/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Gestante, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/02/m-09.jpg" data-g="img/02/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Gestante, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/02/m-10.jpg" data-g="img/02/g-10.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Gestante, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed hor" id="edicao-03" data-cat="Marcas" data-titulo="Theo · nova marca" data-n="03">
-  <header class="ed-head reveal">
-    <span class="ed-n">03</span>
-    <div class="ed-tit"><span class="label">Edição 03 · Marcas</span><h2>Theo · nova marca</h2></div>
-    <span class="label ed-meta">Março 2026<br>11 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/03/m-01.jpg" data-g="img/03/g-01.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Theo · nova marca, foto 1 de 11"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/03/m-02.jpg" data-g="img/03/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 2 de 11"></figure><figure class="ph " data-i="2"><img src="img/03/m-03.jpg" data-g="img/03/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 3 de 11"></figure><figure class="ph " data-i="3"><img src="img/03/m-04.jpg" data-g="img/03/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 4 de 11"></figure><figure class="ph " data-i="4"><img src="img/03/m-05.jpg" data-g="img/03/g-05.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Theo · nova marca, foto 5 de 11"></figure><figure class="ph " data-i="5"><img src="img/03/m-06.jpg" data-g="img/03/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 6 de 11"></figure><figure class="ph " data-i="6"><img src="img/03/m-07.jpg" data-g="img/03/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 7 de 11"></figure><figure class="ph " data-i="7"><img src="img/03/m-08.jpg" data-g="img/03/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 8 de 11"></figure><figure class="ph " data-i="8"><img src="img/03/m-09.jpg" data-g="img/03/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 9 de 11"></figure><figure class="ph " data-i="9"><img src="img/03/m-10.jpg" data-g="img/03/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 10 de 11"></figure><figure class="ph " data-i="10"><img src="img/03/m-11.jpg" data-g="img/03/g-11.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Theo · nova marca, foto 11 de 11"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-04" data-cat="Casamentos" data-titulo="Ariana &amp; Vitor" data-n="04">
-  <header class="ed-head reveal">
-    <span class="ed-n">04</span>
-    <div class="ed-tit"><span class="label">Edição 04 · Casamentos</span><h2>Ariana &amp; Vitor</h2></div>
-    <span class="label ed-meta">Agosto 2026<br>15 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/04/m-01.jpg" data-g="img/04/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 1 de 15"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/04/m-02.jpg" data-g="img/04/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 2 de 15"></figure><figure class="ph " data-i="2"><img src="img/04/m-03.jpg" data-g="img/04/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 3 de 15"></figure><figure class="ph " data-i="3"><img src="img/04/m-04.jpg" data-g="img/04/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 4 de 15"></figure><figure class="ph " data-i="4"><img src="img/04/m-05.jpg" data-g="img/04/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 5 de 15"></figure><figure class="ph " data-i="5"><img src="img/04/m-06.jpg" data-g="img/04/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 6 de 15"></figure><figure class="ph " data-i="6"><img src="img/04/m-07.jpg" data-g="img/04/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 7 de 15"></figure><figure class="ph " data-i="7"><img src="img/04/m-08.jpg" data-g="img/04/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 8 de 15"></figure><figure class="ph " data-i="8"><img src="img/04/m-09.jpg" data-g="img/04/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 9 de 15"></figure><figure class="ph " data-i="9"><img src="img/04/m-10.jpg" data-g="img/04/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 10 de 15"></figure><figure class="ph " data-i="10"><img src="img/04/m-11.jpg" data-g="img/04/g-11.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 11 de 15"></figure><figure class="ph " data-i="11"><img src="img/04/m-12.jpg" data-g="img/04/g-12.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 12 de 15"></figure><figure class="ph " data-i="12"><img src="img/04/m-13.jpg" data-g="img/04/g-13.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 13 de 15"></figure><figure class="ph " data-i="13"><img src="img/04/m-14.jpg" data-g="img/04/g-14.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 14 de 15"></figure><figure class="ph " data-i="14"><img src="img/04/m-15.jpg" data-g="img/04/g-15.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Ariana &amp; Vitor, foto 15 de 15"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-05" data-cat="Retratos" data-titulo="Em casa" data-n="05">
-  <header class="ed-head reveal">
-    <span class="ed-n">05</span>
-    <div class="ed-tit"><span class="label">Edição 05 · Retratos</span><h2>Em casa</h2></div>
-    <span class="label ed-meta">Maio 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/05/m-01.jpg" data-g="img/05/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/05/m-02.jpg" data-g="img/05/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/05/m-03.jpg" data-g="img/05/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/05/m-04.jpg" data-g="img/05/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/05/m-05.jpg" data-g="img/05/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/05/m-06.jpg" data-g="img/05/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/05/m-07.jpg" data-g="img/05/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/05/m-08.jpg" data-g="img/05/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/05/m-09.jpg" data-g="img/05/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Em casa, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/05/m-10.jpg" data-g="img/05/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Em casa, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed hor" id="edicao-06" data-cat="Casamentos" data-titulo="Pré-casamento no campo" data-n="06">
-  <header class="ed-head reveal">
-    <span class="ed-n">06</span>
-    <div class="ed-tit"><span class="label">Edição 06 · Casamentos</span><h2>Pré-casamento no campo</h2></div>
-    <span class="label ed-meta">Agosto 2026<br>12 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/06/m-01.jpg" data-g="img/06/g-01.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 1 de 12"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/06/m-02.jpg" data-g="img/06/g-02.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 2 de 12"></figure><figure class="ph " data-i="2"><img src="img/06/m-03.jpg" data-g="img/06/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 3 de 12"></figure><figure class="ph " data-i="3"><img src="img/06/m-04.jpg" data-g="img/06/g-04.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 4 de 12"></figure><figure class="ph " data-i="4"><img src="img/06/m-05.jpg" data-g="img/06/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 5 de 12"></figure><figure class="ph " data-i="5"><img src="img/06/m-06.jpg" data-g="img/06/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 6 de 12"></figure><figure class="ph " data-i="6"><img src="img/06/m-07.jpg" data-g="img/06/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 7 de 12"></figure><figure class="ph " data-i="7"><img src="img/06/m-08.jpg" data-g="img/06/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 8 de 12"></figure><figure class="ph " data-i="8"><img src="img/06/m-09.jpg" data-g="img/06/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 9 de 12"></figure><figure class="ph " data-i="9"><img src="img/06/m-10.jpg" data-g="img/06/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 10 de 12"></figure><figure class="ph " data-i="10"><img src="img/06/m-11.jpg" data-g="img/06/g-11.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 11 de 12"></figure><figure class="ph " data-i="11"><img src="img/06/m-12.jpg" data-g="img/06/g-12.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Pré-casamento no campo, foto 12 de 12"></figure></div>
-  </div>
-</section>
-<section class="ed hor" id="edicao-07" data-cat="Retratos" data-titulo="15 anos das gêmeas" data-n="07">
-  <header class="ed-head reveal">
-    <span class="ed-n">07</span>
-    <div class="ed-tit"><span class="label">Edição 07 · Retratos</span><h2>15 anos das gêmeas</h2></div>
-    <span class="label ed-meta">Fevereiro 2026<br>11 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/07/m-01.jpg" data-g="img/07/g-01.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 1 de 11"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/07/m-02.jpg" data-g="img/07/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 2 de 11"></figure><figure class="ph " data-i="2"><img src="img/07/m-03.jpg" data-g="img/07/g-03.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 3 de 11"></figure><figure class="ph " data-i="3"><img src="img/07/m-04.jpg" data-g="img/07/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 4 de 11"></figure><figure class="ph " data-i="4"><img src="img/07/m-05.jpg" data-g="img/07/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 5 de 11"></figure><figure class="ph " data-i="5"><img src="img/07/m-06.jpg" data-g="img/07/g-06.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 6 de 11"></figure><figure class="ph " data-i="6"><img src="img/07/m-07.jpg" data-g="img/07/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 7 de 11"></figure><figure class="ph " data-i="7"><img src="img/07/m-08.jpg" data-g="img/07/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 8 de 11"></figure><figure class="ph " data-i="8"><img src="img/07/m-09.jpg" data-g="img/07/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 9 de 11"></figure><figure class="ph " data-i="9"><img src="img/07/m-10.jpg" data-g="img/07/g-10.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 10 de 11"></figure><figure class="ph " data-i="10"><img src="img/07/m-11.jpg" data-g="img/07/g-11.jpg" width="900" height="600" loading="lazy" decoding="async" alt="15 anos das gêmeas, foto 11 de 11"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-08" data-cat="Marcas" data-titulo="Nicolas Skate Shop" data-n="08">
-  <header class="ed-head reveal">
-    <span class="ed-n">08</span>
-    <div class="ed-tit"><span class="label">Edição 08 · Marcas</span><h2>Nicolas Skate Shop</h2></div>
-    <span class="label ed-meta">Março 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/08/m-01.jpg" data-g="img/08/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/08/m-02.jpg" data-g="img/08/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/08/m-03.jpg" data-g="img/08/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/08/m-04.jpg" data-g="img/08/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/08/m-05.jpg" data-g="img/08/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/08/m-06.jpg" data-g="img/08/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/08/m-07.jpg" data-g="img/08/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/08/m-08.jpg" data-g="img/08/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/08/m-09.jpg" data-g="img/08/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/08/m-10.jpg" data-g="img/08/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Nicolas Skate Shop, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-09" data-cat="Casamentos" data-titulo="Bodas de Esmeralda" data-n="09">
-  <header class="ed-head reveal">
-    <span class="ed-n">09</span>
-    <div class="ed-tit"><span class="label">Edição 09 · Casamentos</span><h2>Bodas de Esmeralda</h2></div>
-    <span class="label ed-meta">Janeiro 2026<br>11 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/09/m-01.jpg" data-g="img/09/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 1 de 11"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/09/m-02.jpg" data-g="img/09/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 2 de 11"></figure><figure class="ph " data-i="2"><img src="img/09/m-03.jpg" data-g="img/09/g-03.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 3 de 11"></figure><figure class="ph " data-i="3"><img src="img/09/m-04.jpg" data-g="img/09/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 4 de 11"></figure><figure class="ph " data-i="4"><img src="img/09/m-05.jpg" data-g="img/09/g-05.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 5 de 11"></figure><figure class="ph " data-i="5"><img src="img/09/m-06.jpg" data-g="img/09/g-06.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 6 de 11"></figure><figure class="ph " data-i="6"><img src="img/09/m-07.jpg" data-g="img/09/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 7 de 11"></figure><figure class="ph " data-i="7"><img src="img/09/m-08.jpg" data-g="img/09/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 8 de 11"></figure><figure class="ph " data-i="8"><img src="img/09/m-09.jpg" data-g="img/09/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 9 de 11"></figure><figure class="ph " data-i="9"><img src="img/09/m-10.jpg" data-g="img/09/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 10 de 11"></figure><figure class="ph " data-i="10"><img src="img/09/m-11.jpg" data-g="img/09/g-11.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Bodas de Esmeralda, foto 11 de 11"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-10" data-cat="Eventos" data-titulo="Formatura Técnico em Enfermagem" data-n="10">
-  <header class="ed-head reveal">
-    <span class="ed-n">10</span>
-    <div class="ed-tit"><span class="label">Edição 10 · Eventos</span><h2>Formatura Técnico em Enfermagem</h2></div>
-    <span class="label ed-meta">Junho 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/10/m-01.jpg" data-g="img/10/g-01.jpg" width="599" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/10/m-02.jpg" data-g="img/10/g-02.jpg" width="599" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/10/m-03.jpg" data-g="img/10/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/10/m-04.jpg" data-g="img/10/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/10/m-05.jpg" data-g="img/10/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/10/m-06.jpg" data-g="img/10/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/10/m-07.jpg" data-g="img/10/g-07.jpg" width="599" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/10/m-08.jpg" data-g="img/10/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/10/m-09.jpg" data-g="img/10/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/10/m-10.jpg" data-g="img/10/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Formatura Técnico em Enfermagem, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-11" data-cat="Infantil" data-titulo="Chá revelação" data-n="11">
-  <header class="ed-head reveal">
-    <span class="ed-n">11</span>
-    <div class="ed-tit"><span class="label">Edição 11 · Infantil</span><h2>Chá revelação</h2></div>
-    <span class="label ed-meta">Dezembro 2026<br>14 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/11/m-01.jpg" data-g="img/11/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 1 de 14"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/11/m-02.jpg" data-g="img/11/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 2 de 14"></figure><figure class="ph " data-i="2"><img src="img/11/m-03.jpg" data-g="img/11/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 3 de 14"></figure><figure class="ph " data-i="3"><img src="img/11/m-04.jpg" data-g="img/11/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 4 de 14"></figure><figure class="ph " data-i="4"><img src="img/11/m-05.jpg" data-g="img/11/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 5 de 14"></figure><figure class="ph " data-i="5"><img src="img/11/m-06.jpg" data-g="img/11/g-06.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Chá revelação, foto 6 de 14"></figure><figure class="ph " data-i="6"><img src="img/11/m-07.jpg" data-g="img/11/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 7 de 14"></figure><figure class="ph " data-i="7"><img src="img/11/m-08.jpg" data-g="img/11/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 8 de 14"></figure><figure class="ph " data-i="8"><img src="img/11/m-09.jpg" data-g="img/11/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 9 de 14"></figure><figure class="ph " data-i="9"><img src="img/11/m-10.jpg" data-g="img/11/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 10 de 14"></figure><figure class="ph " data-i="10"><img src="img/11/m-11.jpg" data-g="img/11/g-11.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Chá revelação, foto 11 de 14"></figure><figure class="ph " data-i="11"><img src="img/11/m-12.jpg" data-g="img/11/g-12.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 12 de 14"></figure><figure class="ph " data-i="12"><img src="img/11/m-13.jpg" data-g="img/11/g-13.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Chá revelação, foto 13 de 14"></figure><figure class="ph " data-i="13"><img src="img/11/m-14.jpg" data-g="img/11/g-14.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Chá revelação, foto 14 de 14"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-12" data-cat="Retratos" data-titulo="Turma de Pedagogia" data-n="12">
-  <header class="ed-head reveal">
-    <span class="ed-n">12</span>
-    <div class="ed-tit"><span class="label">Edição 12 · Retratos</span><h2>Turma de Pedagogia</h2></div>
-    <span class="label ed-meta">Fevereiro 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/12/m-01.jpg" data-g="img/12/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/12/m-02.jpg" data-g="img/12/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/12/m-03.jpg" data-g="img/12/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/12/m-04.jpg" data-g="img/12/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/12/m-05.jpg" data-g="img/12/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/12/m-06.jpg" data-g="img/12/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/12/m-07.jpg" data-g="img/12/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/12/m-08.jpg" data-g="img/12/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/12/m-09.jpg" data-g="img/12/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/12/m-10.jpg" data-g="img/12/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Turma de Pedagogia, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-13" data-cat="Eventos" data-titulo="Corrida de rua" data-n="13">
-  <header class="ed-head reveal">
-    <span class="ed-n">13</span>
-    <div class="ed-tit"><span class="label">Edição 13 · Eventos</span><h2>Corrida de rua</h2></div>
-    <span class="label ed-meta">Março 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/13/m-01.jpg" data-g="img/13/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/13/m-02.jpg" data-g="img/13/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/13/m-03.jpg" data-g="img/13/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/13/m-04.jpg" data-g="img/13/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/13/m-05.jpg" data-g="img/13/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/13/m-06.jpg" data-g="img/13/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/13/m-07.jpg" data-g="img/13/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/13/m-08.jpg" data-g="img/13/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/13/m-09.jpg" data-g="img/13/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/13/m-10.jpg" data-g="img/13/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Corrida de rua, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed hor" id="edicao-14" data-cat="Infantil" data-titulo="Jardim encantado · 2 anos" data-n="14">
-  <header class="ed-head reveal">
-    <span class="ed-n">14</span>
-    <div class="ed-tit"><span class="label">Edição 14 · Infantil</span><h2>Jardim encantado · 2 anos</h2></div>
-    <span class="label ed-meta">Setembro 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/14/m-01.jpg" data-g="img/14/g-01.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/14/m-02.jpg" data-g="img/14/g-02.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/14/m-03.jpg" data-g="img/14/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/14/m-04.jpg" data-g="img/14/g-04.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/14/m-05.jpg" data-g="img/14/g-05.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/14/m-06.jpg" data-g="img/14/g-06.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/14/m-07.jpg" data-g="img/14/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/14/m-08.jpg" data-g="img/14/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/14/m-09.jpg" data-g="img/14/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/14/m-10.jpg" data-g="img/14/g-10.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Jardim encantado · 2 anos, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-15" data-cat="Eventos" data-titulo="Júri simulado" data-n="15">
-  <header class="ed-head reveal">
-    <span class="ed-n">15</span>
-    <div class="ed-tit"><span class="label">Edição 15 · Eventos</span><h2>Júri simulado</h2></div>
-    <span class="label ed-meta">Novembro 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/15/m-01.jpg" data-g="img/15/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Júri simulado, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/15/m-02.jpg" data-g="img/15/g-02.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/15/m-03.jpg" data-g="img/15/g-03.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/15/m-04.jpg" data-g="img/15/g-04.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/15/m-05.jpg" data-g="img/15/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Júri simulado, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/15/m-06.jpg" data-g="img/15/g-06.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/15/m-07.jpg" data-g="img/15/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/15/m-08.jpg" data-g="img/15/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/15/m-09.jpg" data-g="img/15/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/15/m-10.jpg" data-g="img/15/g-10.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Júri simulado, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-16" data-cat="Infantil" data-titulo="Cerejas · 1 ano" data-n="16">
-  <header class="ed-head reveal">
-    <span class="ed-n">16</span>
-    <div class="ed-tit"><span class="label">Edição 16 · Infantil</span><h2>Cerejas · 1 ano</h2></div>
-    <span class="label ed-meta">Julho 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/16/m-01.jpg" data-g="img/16/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/16/m-02.jpg" data-g="img/16/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/16/m-03.jpg" data-g="img/16/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/16/m-04.jpg" data-g="img/16/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/16/m-05.jpg" data-g="img/16/g-05.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/16/m-06.jpg" data-g="img/16/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/16/m-07.jpg" data-g="img/16/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/16/m-08.jpg" data-g="img/16/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/16/m-09.jpg" data-g="img/16/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/16/m-10.jpg" data-g="img/16/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Cerejas · 1 ano, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-17" data-cat="Infantil" data-titulo="Futebol · 6 anos" data-n="17">
-  <header class="ed-head reveal">
-    <span class="ed-n">17</span>
-    <div class="ed-tit"><span class="label">Edição 17 · Infantil</span><h2>Futebol · 6 anos</h2></div>
-    <span class="label ed-meta">Setembro 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/17/m-01.jpg" data-g="img/17/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/17/m-02.jpg" data-g="img/17/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/17/m-03.jpg" data-g="img/17/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/17/m-04.jpg" data-g="img/17/g-04.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/17/m-05.jpg" data-g="img/17/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/17/m-06.jpg" data-g="img/17/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/17/m-07.jpg" data-g="img/17/g-07.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/17/m-08.jpg" data-g="img/17/g-08.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/17/m-09.jpg" data-g="img/17/g-09.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/17/m-10.jpg" data-g="img/17/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Futebol · 6 anos, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-18" data-cat="Infantil" data-titulo="Fazendinha · 1 ano" data-n="18">
-  <header class="ed-head reveal">
-    <span class="ed-n">18</span>
-    <div class="ed-tit"><span class="label">Edição 18 · Infantil</span><h2>Fazendinha · 1 ano</h2></div>
-    <span class="label ed-meta">Janeiro 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/18/m-01.jpg" data-g="img/18/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/18/m-02.jpg" data-g="img/18/g-02.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/18/m-03.jpg" data-g="img/18/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/18/m-04.jpg" data-g="img/18/g-04.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/18/m-05.jpg" data-g="img/18/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/18/m-06.jpg" data-g="img/18/g-06.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/18/m-07.jpg" data-g="img/18/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/18/m-08.jpg" data-g="img/18/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/18/m-09.jpg" data-g="img/18/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/18/m-10.jpg" data-g="img/18/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Fazendinha · 1 ano, foto 10 de 10"></figure></div>
-  </div>
-</section>
-<section class="ed vert" id="edicao-19" data-cat="Infantil" data-titulo="Super Mario · 5 anos" data-n="19">
-  <header class="ed-head reveal">
-    <span class="ed-n">19</span>
-    <div class="ed-tit"><span class="label">Edição 19 · Infantil</span><h2>Super Mario · 5 anos</h2></div>
-    <span class="label ed-meta">Abril 2026<br>10 fotografias</span>
-  </header>
-  <div class="ed-body">
-    <div class="ed-capa"><figure class="ph capa" data-i="0"><img src="img/19/m-01.jpg" data-g="img/19/g-01.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 1 de 10"></figure></div>
-    <div class="ed-grade"><figure class="ph " data-i="1"><img src="img/19/m-02.jpg" data-g="img/19/g-02.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 2 de 10"></figure><figure class="ph " data-i="2"><img src="img/19/m-03.jpg" data-g="img/19/g-03.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 3 de 10"></figure><figure class="ph " data-i="3"><img src="img/19/m-04.jpg" data-g="img/19/g-04.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 4 de 10"></figure><figure class="ph " data-i="4"><img src="img/19/m-05.jpg" data-g="img/19/g-05.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 5 de 10"></figure><figure class="ph " data-i="5"><img src="img/19/m-06.jpg" data-g="img/19/g-06.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 6 de 10"></figure><figure class="ph " data-i="6"><img src="img/19/m-07.jpg" data-g="img/19/g-07.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 7 de 10"></figure><figure class="ph " data-i="7"><img src="img/19/m-08.jpg" data-g="img/19/g-08.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 8 de 10"></figure><figure class="ph " data-i="8"><img src="img/19/m-09.jpg" data-g="img/19/g-09.jpg" width="900" height="600" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 9 de 10"></figure><figure class="ph " data-i="9"><img src="img/19/m-10.jpg" data-g="img/19/g-10.jpg" width="600" height="900" loading="lazy" decoding="async" alt="Super Mario · 5 anos, foto 10 de 10"></figure></div>
-  </div>
-</section>
-
   <section class="manifesto">
     <blockquote class="reveal">A gente fotografa para que o esquecimento não vença.</blockquote>
     <span class="label reveal">GFD · Galeria Faladigo</span>
@@ -442,14 +257,14 @@ body.trava{overflow:hidden}
 <script>
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-addEventListener('load',()=>setTimeout(()=>$('#pre').classList.add('fora'),500));
-setTimeout(()=>$('#pre').classList.add('fora'),2600);
+addEventListener('load',()=>setTimeout(()=>$('#pre')&&$('#pre').classList.add('fora'),500));
+setTimeout(()=>$('#pre')&&$('#pre').classList.add('fora'),2600);
 
 const nav=$('#nav');const onScroll=()=>nav.classList.toggle('solida',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 // hero: troca suave entre capas verticais
 const hs=$$('#heroFoto img'),cap=$('#heroCap');let hi=0;
-const showHero=i=>{hs.forEach((im,k)=>im.classList.toggle('on',k===i));cap.textContent='Edição '+hs[i].dataset.cap};
+const showHero=i=>{hs.forEach((im,k)=>im.classList.toggle('on',k===i));cap.textContent=hs[i].dataset.cap};
 if(hs.length){showHero(0);setInterval(()=>{hi=(hi+1)%hs.length;showHero(hi)},5200)}
 
 // reveal + fotos aparecem ao carregar
@@ -461,7 +276,7 @@ $$('.ph img').forEach(im=>{const ok=()=>im.classList.add('ok');im.complete&&im.n
 $$('.chips button').forEach(b=>b.addEventListener('click',()=>{
   $$('.chips button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;
   $$('#lista li').forEach(li=>li.classList.toggle('off',!!f&&li.dataset.cat!==f));
-  $$('.ed').forEach(s=>s.classList.toggle('off',!!f&&s.dataset.cat!==f));
+  $$('.ed,.cat-div').forEach(s=>s.classList.toggle('off',!!f&&s.dataset.cat!==f));
 }));
 
 // miniatura que segue o cursor no índice
@@ -475,7 +290,7 @@ $$('#lista a').forEach(a=>{
 // lightbox por edição
 const lb=$('#lb'),li=$('#lbImg');let fotos=[],k=0,sec=null;
 const mostra=()=>{const im=fotos[k];li.style.opacity=0;const n=new Image();n.onload=()=>{li.src=n.src;li.alt=im.alt;li.style.opacity=1};n.src=im.dataset.g;
-  $('#lbCap').textContent='Edição '+sec.dataset.n+' · '+sec.dataset.titulo;$('#lbN').textContent=(k+1)+' / '+fotos.length;
+  $('#lbCap').textContent=sec.dataset.n+' · '+sec.dataset.titulo;$('#lbN').textContent=(k+1)+' / '+fotos.length;
   const p=fotos[(k+1)%fotos.length];new Image().src=p.dataset.g};
 const abre=(s,i)=>{sec=s;fotos=$$('.ph img',s);k=i;mostra();lb.classList.add('on');document.body.classList.add('trava')};
 const fecha=()=>{lb.classList.remove('on');document.body.classList.remove('trava')};
