@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://faladigo.github.io/galeriafaladigo/sitemap.xml
